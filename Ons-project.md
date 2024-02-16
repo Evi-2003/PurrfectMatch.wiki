@@ -1,5 +1,8 @@
-**Ons project**<br>
-Is een webapp waar mensen met katachtigen kunnen matchen en adopteren door geld te doneren. 
+**Drie concepten**<br>
+- 
+
+**Gekozen concept**<br>
+Is een webapp waar mensen met katachtigen kunnen matchen en vervolgens kunnen adopteren of doneren. 
 Aan het begin krijg je een aantal vragen over je persoonlijkheid, zo kan je matchen met katachtigen dieren die dezelfde persoonlijkheid hebben. 
 
 **Doelgroep**<br>
@@ -12,4 +15,11 @@ Dierenliefhebbers die graag katachtigen dieren willen helpen ondersteunen. Voor 
 4. 
 
 **Uitdagingen**<br>
+1. 
+
+**Job stories**<br>
+1. 
+1. 
+1. 
+1. 
 1. 
