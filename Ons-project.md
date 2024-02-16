@@ -1,5 +1,8 @@
 **Drie concepten**<br>
-- 
+- Films
+- Muziek
+- Katachtige
+- Boeren 
 
 **Gekozen concept**<br>
 Is een webapp waar mensen met katachtigen kunnen matchen en vervolgens kunnen adopteren of doneren. 
@@ -18,8 +21,8 @@ Dierenliefhebbers die graag katachtigen dieren willen helpen ondersteunen. Voor 
 1. 
 
 **Job stories**<br>
-1. 
-1. 
-1. 
-1. 
-1. 
+1. Wanneer een account aanmaak, wil ik mijn personaliteit aangeven, zodat ik een passende match kan vinden. 
+1. Wanneer ik een passende match zoek, wil ik kunnen filteren en soorteren, zodat ik een passende match vind.
+1. Wanneer ik wil doneren wil ik zelf kunnen bepalen hoeveel ik wil doneren. 
+1. Wanneer ik ga adopteren, wil ik gegevens weten zodat, zodat ik er goed op kan voorbereiden. 
+1. Wanneer ik een donatie maak, wil ik een ranking zien van alle (top)donaties, zodat ik kan zien hoe veel de site heeft opgehaalt. 
