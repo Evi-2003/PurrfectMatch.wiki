@@ -26,3 +26,6 @@ Dierenliefhebbers die graag katachtigen dieren willen helpen ondersteunen. Voor 
 1. Wanneer ik wil doneren wil ik zelf kunnen bepalen hoeveel ik wil doneren. 
 1. Wanneer ik ga adopteren, wil ik gegevens weten zodat, zodat ik er goed op kan voorbereiden. 
 1. Wanneer ik een donatie maak, wil ik een ranking zien van alle (top)donaties, zodat ik kan zien hoe veel de site heeft opgehaalt. 
+
+**Wireframes**<br>
+<img width="851" alt="Schermafbeelding 2024-02-27 om 4 34 41 PM" src="https://github.com/Evi-2003/PurrfectMatch/assets/81301092/1d12c174-37ac-4f2c-b182-77006b09583b">
