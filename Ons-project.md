@@ -27,7 +27,7 @@ Dierenliefhebbers die graag katachtigen dieren willen helpen ondersteunen. Voor 
 1. Wanneer ik ga adopteren, wil ik gegevens weten zodat, zodat ik er goed op kan voorbereiden. 
 1. Wanneer ik een donatie maak, wil ik een ranking zien van alle (top)donaties, zodat ik kan zien hoe veel de site heeft opgehaalt. <br>
 
-**dingen te doen<br>
+**dingen te doen**<br>
 1. Top donaties, Wie doneert? hoeveel?
 2. Inlog/Registreren, Naam | Achternaam | Leeftijd | wachtwoord |  email
 3. Vragenlijst om een dier te kunnen koppelen
