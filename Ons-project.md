@@ -1,9 +1,9 @@
 # Ons idee
 **Drie concepten**<br>
 - Een app waarbij gebruikers worden gematched met elkaar op basis van de films die ze nog willen kijken. De gebruiker kan hierbij in de app films kiezen die hij/zij nog wilt bekijken, daarmee kan hij mensen zoeken die dezelfde films ook nog willen zien en als hij iemand met dezelfde film heeft gevonden kan uitnodigen. 
-- Muziek
+- De gebruiker kan bij het maken van een account zijn muziek smaak aangeven, hiermee kan de gebruiker andere met dezelfde muziek smaak ontmoeten om samen naar muziek te luisteren. (of zo?? - nog aanpassen).
 - Katachtige
-- Boeren 
+- een app zodat boeren en klanten met elkaar kunnen matchen. Hierbij kan de boer aangeven wat voor producten hij heeft liggen, waardoor de klant een overzicht heeft van verse producten uit de buurt en de lokale markt ondersteunen.
 
 **Gekozen concept**<br>
 Is een webapp waar mensen met katachtigen kunnen matchen en vervolgens kunnen adopteren of doneren. 
