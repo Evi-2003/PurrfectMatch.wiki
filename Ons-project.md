@@ -14,9 +14,9 @@ Dierenliefhebbers die graag katachtigen dieren willen helpen ondersteunen. Voor 
 
 **Wensen**<br>
 1. Persoonlijkheid kunnen aangeven middels een paar vragen.
-2. Kunnen swipen tussen de dieren, en een snel overzicht hebben over het dier
+2. Een overzicht van alle dieren om voor de gebruiker een goede keuze te maken.
 3. Gemakkelijk/snel proces om een dier te kunnen adopteren
-4. 
+4. Kunnen filteren en sorteren, zodat de gebruiker een dier kan adopteren die bij de gebruiker past.
 
 **Uitdagingen**<br>
 1. 
