@@ -1,3 +1,4 @@
+# Ons idee
 **Drie concepten**<br>
 - Films
 - Muziek
@@ -32,5 +33,5 @@ Dierenliefhebbers die graag katachtigen dieren willen helpen ondersteunen. Voor 
 2. Inlog/Registreren, Naam | Achternaam | Leeftijd | wachtwoord |  email
 3. Vragenlijst om een dier te kunnen koppelen
 
-**Wireframes**<br>
+# Wireframes
 <img width="851" alt="Schermafbeelding 2024-02-27 om 4 34 41 PM" src="https://github.com/Evi-2003/PurrfectMatch/assets/81301092/1d12c174-37ac-4f2c-b182-77006b09583b">
