@@ -1,6 +1,6 @@
 # Ons idee
 **Drie concepten**<br>
-- Films
+- Een app waarbij gebruikers worden gematched met elkaar op basis van de films die ze nog willen kijken. De gebruiker kan hierbij in de app films kiezen die hij/zij nog wilt bekijken, daarmee kan hij mensen zoeken die dezelfde films ook nog willen zien en als hij iemand met dezelfde film heeft gevonden kan uitnodigen. 
 - Muziek
 - Katachtige
 - Boeren 
