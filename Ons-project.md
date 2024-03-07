@@ -33,5 +33,10 @@ Dierenliefhebbers die graag katachtigen dieren willen helpen ondersteunen. Voor 
 2. Inlog/Registreren, Naam | Achternaam | Leeftijd | wachtwoord |  email
 3. Vragenlijst om een dier te kunnen koppelen
 
-# Wireframes
-<img width="851" alt="Schermafbeelding 2024-02-27 om 4 34 41 PM" src="https://github.com/Evi-2003/PurrfectMatch/assets/81301092/1d12c174-37ac-4f2c-b182-77006b09583b">
+# Flow
+<img width="492" alt="Schermafbeelding 2024-03-07 om 10 10 12 AM" src="https://github.com/Evi-2003/PurrfectMatch/assets/81301092/b0d5c437-b407-47c0-91d8-887cebc81cf0">
+
+# Kleuren thema
+<img width="620" alt="Schermafbeelding 2024-03-07 om 10 11 02 AM" src="https://github.com/Evi-2003/PurrfectMatch/assets/81301092/c1e0b21b-b54f-4da5-a249-57a1adf9e345">
+
+
