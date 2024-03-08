@@ -19,7 +19,3 @@ Hiermee ben ik begonnen met het wachtwoord herstel, wat neer komt op het patchen
 
 ### Vragen
 Mis ik nu nog functies voor het inloggen en registreren
-=======
-
-Hiermee ben ik begonnen met het wachtwoord herstel, wat neer komt op het patchen van een object omdat ik de rest van de funties al had maar die alleen nog anders neer moest zetten. Het patchen is alleen tot nu toe nog niet gelukt, er zit nog ergens een fout tussen de form en server, want de ingevulde data komt niet goed over.
->>>>>>> e576af6a43196d4ef0f8204fe87ab63e361a6181
