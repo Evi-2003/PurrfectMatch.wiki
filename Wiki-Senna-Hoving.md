@@ -14,4 +14,5 @@ Nadat mijn code werkte via het voorbeeld heb ik gekeken hoe ik dit toe kan passe
 - Foutmeldingen / feedback als gebruiker dingen niet goed invuld 
 - Vergrendeling na meerdere mislukte pogingen (nice to have)
 - Wachtwoord herstel
+
 Hiermee ben ik begonnen met het wachtwoord herstel, wat neer komt op het patchen van een object omdat ik de rest van de funties al had maar die alleen nog anders neer moest zetten. Het patchen is alleen tot nu toe nog niet gelukt, er zit nog ergens een fout tussen de form en server, want de ingevulde data komt niet goed over.
