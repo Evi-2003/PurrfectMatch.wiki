@@ -73,12 +73,58 @@ De gegevens die wij nodig hebben van de gebruikers (aanbieders en zoekers) en de
 
 
 ### Dieren:
-- Naam (Als die bekend is)
-- Geslacht
-- Leeftijd / geboorte datum
-- Beschrijving
-- Soort 
-- 
+<-------------- begin Voor normale huiskatten -------------->
+
+    Algemene informatie:
+        Naam van de kat (indien bekend).
+        Leeftijd van de kat.
+        Geslacht van de kat.
+        Ras (indien bekend) of omschrijving van het uiterlijk.
+        Kleur / Markeringen.
+
+    Gezondheidsinformatie:
+        Vaccinatiegeschiedenis (datum van de laatste vaccinatie, tegen welke ziekten).
+        Informatie over sterilisatie / castratie.
+        Gezondheidsproblemen of medicatie die de kat momenteel nodig heeft.
+        Eventuele bekende allergieën of dieetvereisten.
+
+    Gedragsinformatie:
+        Sociaal gedrag met mensen (vriendelijkheid, verlegenheid, agressie, etc.).
+        Gedrag met andere dieren (katten, honden, etc.).
+        Zindelijkheid.
+        Algemene activiteitsniveau (speelsheid, energieniveau, etc.).
+
+    Geschiedenis van de kat:
+        Reden van afstand (indien bekend).
+        Eventuele bekende geschiedenis van mishandeling of verwaarlozing.
+
+<-------------- einde Voor normale huiskatten -------------->
+
+
+<-------------- begin Voor wilde katachtigen: -------------->
+
+    Soort identificatie:
+        Soort katachtige (bijv. wilde kat, verwilderde huiskat, lynx, etc.).
+        Leeftijdsschatting (indien mogelijk).
+        Geslacht (indien bekend).
+
+    Gedragsinformatie:
+        Mate van wilde natuur (bijv. tam, gedeeltelijk tam, volledig wild).
+        Bekend gedrag (bijv. agressie, angst, vertrouwen jegens mensen).
+
+    Gezondheidsinformatie:
+        Algemene gezondheidstoestand.
+        Vaccinatiegeschiedenis (indien bekend).
+        Eventuele bekende medische problemen.
+
+    Leefomstandigheden:
+        Waar werd de katachtige gevonden?
+        Bekende interacties met andere wilde dieren.
+
+    Plaatsingsopties:
+        Geschikte omgeving voor de specifieke katachtige (bijv. wildpark, beschermde leefomgeving, etc.).
+<-------------- einde Voor wilde katachtigen: -------------->
+
 
 
  <---------- begin formulier voor het afstand doen van een dier --------->
