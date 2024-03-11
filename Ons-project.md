@@ -39,4 +39,37 @@ Dierenliefhebbers die graag katachtigen dieren willen helpen ondersteunen. Voor 
 # Kleuren thema
 <img width="620" alt="Schermafbeelding 2024-03-07 om 10 11 02 AM" src="https://github.com/Evi-2003/PurrfectMatch/assets/81301092/c1e0b21b-b54f-4da5-a249-57a1adf9e345">
 
+## Features 
+Alle features die in het huidige ontwerp van de app zitten / gemaakt moeten worden: 
+- Inloggen op een bestaand account
+- Registreren / Aanmaken van een account
+- Aanbieden van een dier
+- Filteren op dieren 
+- Soorteren op dieren
+- Like / Save van dieren 
+- het adopteren van een dier
+- Mail box / verzoeken
+- Slideren met 'stalende dieren'
+- Conformatie scherm voor aanbieden en adopteren 
+- Uitloggen account
+- Contact??
+- Pop-up dat het aanbieden of adopteren goed is gegaan (op volgende scherm)??
 
+## Gegevens 
+De gegevens die wij nodig hebben van de gebruikers (aanbieders en zoekers) en de dieren die worden aangeboden. 
+
+### Gebruiker:
+- Naam
+- Wachtwoord
+- Email
+- Telefoon?
+- Adress
+- 
+
+### Dieren:
+- Naam (Als die er is)
+- Geslacht
+- Leeftijd / geboorte datum
+- Beschrijving (niet verplicht??)
+- Soort (Dropdown)
+- 
