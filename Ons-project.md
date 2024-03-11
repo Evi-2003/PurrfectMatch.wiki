@@ -80,7 +80,8 @@ De gegevens die wij nodig hebben van de gebruikers (aanbieders en zoekers) en de
 - Soort 
 - 
 
-formulier voor het afstand doen van het dier. 
+
+ <---------- begin formulier voor het afstand doen van een dier --------->
 Persoonlijke Informatie:
 
 Naam:
@@ -109,3 +110,5 @@ Geef een korte beschrijving van waarom u afstand wilt doen van de kat:
 Opmerkingen / Extra Informatie:
 
 Gebruik dit gedeelte om eventuele extra informatie toe te voegen die u relevant acht:
+
+ <---------- Einde formulier voor het afstand doen van een dier --------->
