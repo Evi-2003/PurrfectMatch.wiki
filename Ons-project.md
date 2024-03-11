@@ -128,6 +128,7 @@ De gegevens die wij nodig hebben van de gebruikers (aanbieders en zoekers) en de
 
 
  <---------- begin formulier voor het afstand doen van een dier --------->
+
 Persoonlijke Informatie:
 
 Naam:
