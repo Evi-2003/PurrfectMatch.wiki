@@ -67,9 +67,9 @@ De gegevens die wij nodig hebben van de gebruikers (aanbieders en zoekers) en de
 - 
 
 ### Dieren:
-- Naam (Als die er is)
+- Naam (Als die bekend is)
 - Geslacht
 - Leeftijd / geboorte datum
-- Beschrijving (niet verplicht??)
-- Soort (Dropdown)
+- Beschrijving
+- Soort 
 - 
