@@ -59,12 +59,18 @@ Alle features die in het huidige ontwerp van de app zitten / gemaakt moeten word
 De gegevens die wij nodig hebben van de gebruikers (aanbieders en zoekers) en de dieren die worden aangeboden. 
 
 ### Gebruiker:
-- Naam
-- Wachtwoord
+- Voornaam
+- Tussenvoegsel
+- Achternaam
+- Geslacht
+- Postcode
+- Huisnummer
+- Straat
+- Woonplaats
+- Telefoonnummer
 - Email
-- Telefoon?
-- Adress
-- 
+- Wachtwoord
+
 
 ### Dieren:
 - Naam (Als die bekend is)
@@ -73,3 +79,33 @@ De gegevens die wij nodig hebben van de gebruikers (aanbieders en zoekers) en de
 - Beschrijving
 - Soort 
 - 
+
+formulier voor het afstand doen van het dier. 
+Persoonlijke Informatie:
+
+Naam:
+Adres:
+Telefoonnummer:
+E-mailadres:
+
+Informatie over de Kat:
+
+Naam van de Kat:
+Leeftijd van de Kat:
+Geslacht van de Kat: (Man / Vrouw)
+Ras van de Kat: (Indien bekend)
+Kleur / Markeringen:
+Is de kat gesteriliseerd / gecastreerd? (Ja / Nee)
+Is de kat ingeënt? (Ja / Nee)
+Is de kat gechipt? (Ja / Nee)
+Is de kat zindelijk? (Ja / Nee)
+Heeft de kat eventuele medische aandoeningen? (Ja / Nee, zo ja, geef details)
+Is de kat sociaal met andere dieren / mensen? (Ja / Nee, zo nee, geef details)
+
+Reden voor Afstand Doen:
+
+Geef een korte beschrijving van waarom u afstand wilt doen van de kat:
+
+Opmerkingen / Extra Informatie:
+
+Gebruik dit gedeelte om eventuele extra informatie toe te voegen die u relevant acht:
