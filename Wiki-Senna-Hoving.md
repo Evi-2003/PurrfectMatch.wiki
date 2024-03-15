@@ -16,6 +16,9 @@ Nadat mijn code werkte via het voorbeeld heb ik gekeken hoe ik dit toe kan passe
 - Wachtwoord herstel
 Hiermee ben ik begonnen met het wachtwoord herstel, wat neer komt op het patchen van een object omdat ik de rest van de funties al had maar die alleen nog anders neer moest zetten. Het patchen is alleen tot nu toe nog niet gelukt, er zit nog ergens een fout tussen de form en server, want de ingevulde data komt niet goed over.
 
+### Vragen 
+Miss ik nu nog functie voor het inloggen en registreren?
+
 ## Week 5 (11/03 - 17/03)
 Deze week heb ik verder gewerkt aan de inlog en registratie feature in de app, ik ben begonnen waar ik vorige week niet helemaal uitkwam. Namelijk get aanpassen / patchen van een object in de database. Het is een heletijd niet gelukt, ik heb van alles geprobeert maar uiteindelijk heb ik het nagevraagd en ben ik erachter gekomen dat de 'methode' patch niet echt gebruikt word, en ik beter gebruik kon maken van post. 
 
