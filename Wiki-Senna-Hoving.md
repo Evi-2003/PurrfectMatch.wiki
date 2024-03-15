@@ -14,8 +14,14 @@ Nadat mijn code werkte via het voorbeeld heb ik gekeken hoe ik dit toe kan passe
 - Foutmeldingen / feedback als gebruiker dingen niet goed invuld 
 - Vergrendeling na meerdere mislukte pogingen (nice to have)
 - Wachtwoord herstel
-<<<<<<< HEAD
 Hiermee ben ik begonnen met het wachtwoord herstel, wat neer komt op het patchen van een object omdat ik de rest van de funties al had maar die alleen nog anders neer moest zetten. Het patchen is alleen tot nu toe nog niet gelukt, er zit nog ergens een fout tussen de form en server, want de ingevulde data komt niet goed over.
 
-### Vragen
-Mis ik nu nog functies voor het inloggen en registreren
+## Week 5 (11/03 - 17/03)
+Deze week heb ik verder gewerkt aan de inlog en registratie feature in de app, ik ben begonnen waar ik vorige week niet helemaal uitkwam. Namelijk get aanpassen / patchen van een object in de database. Het is een heletijd niet gelukt, ik heb van alles geprobeert maar uiteindelijk heb ik het nagevraagd en ben ik erachter gekomen dat de 'methode' patch niet echt gebruikt word, en ik beter gebruik kon maken van post. 
+
+### Toevoegen
+Daarna was het maken van de registratie pagina eigenlijk heel simpel, hiervoor kon ik namelijk grootendeels van mijn test post gebruiken, dus dat is samen met het aanpassen van de objecten goed gelukt. 
+Het inlog was echter wel nog een kleine uitdaging, in het begin wist ik namelijk niet zo goed hoe ik dit moest gaan maken. Maar uiteindelijk heb ik het op de volgende manier gedaan: ik haal het ingevulde email en wachtwoord op iit het form die stop ik in een const, vervolgens kijk ik of de email overheenkomt met een uit de database, als laatst vergelijk ik het ingevoerde wachtwoord met het wachtwoord van de opgehaalde email.
+
+### Verbeteren
+En het hashen en sessions toegevoegd.
