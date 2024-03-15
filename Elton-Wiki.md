@@ -6,7 +6,7 @@ Waar ga ik aan werken? - Nu ik ben overgestapt naar de front end, ga ik kijken n
 
 Waar loop ik tegen aan? - Ik loop op dit moment nergens tegenaan. 
 
-# Week 4
+# Week 5
 Mijn werk - In de afgelopen week heb ik mij gefocust op het leren van de html/css taal door middel van het maken van opdrachtjes die ik mezelf heb gegeven. Verder heb ik gekeken naar het ontwerp en dit aangepast. 
 
 Waar ga ik aan werken? - Nu met refresher op de html/css en een beetje meer kennis erover ben ik er klaar voor om er tegenaan te gaan en ga ik beginnen met het vormgeven van de login pagina. 
