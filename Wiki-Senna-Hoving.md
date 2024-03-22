@@ -3,8 +3,110 @@
 ## Week 4 (04/03 - 10/03)
 Deze week ben ik begonnen met het aan maken van een database op mongoDB, daar heb ik vervolgens objecten uit proberen te 'lezen' en 'creëren'. Dit heb ik als eerst gedaan aan de hand van de guide van mongoDB(https://www.mongodb.com/docs/guides/crud/read/). Hiermee heb ik dus de sample data over planeten uit mijn databse opgehaald en weergeven op een pagina. Ook heb een form hierbij toegevoegd waarmee je een objecten toe kan voegen aan de database met bijna dezelfde soort code als het ophalen. 
 
+```
+/* mongodb datebase lezen */
+const { MongoClient } = require("mongodb");
+const uri = process.env.API_KEY;
+const client = new MongoClient(uri);
+async function run() {
+  try {
+    await client.connect();
+    // database and collection code goes here
+    const db = client.db("sample_guides");
+    const coll = db.collection("planets");
+
+    // find code goes here
+    const cursor = coll.find();
+
+    // iterate code goes here
+    await cursor.forEach(planet =>{
+      console.log(planet), 
+      planetsArray.push(planet);
+    })
+
+  } finally {
+    // Ensures that the client will close when you finish/error
+    await client.close();
+  }
+}
+run().catch(console.dir);
+
+/* route */
+app.get('/planets', function (req, res) {
+  res.render('planets', { planets: planetsArray })
+})
+
+/* mongodb datebase creëren */ 
+app.post('/', async (req, res) => {
+  try {
+    await client.connect();
+    const db = client.db('sample_guides');
+    const coll = db.collection('planets');
+
+    const planetData = {
+      name: req.body.name,
+      orderFromSun: req.body.orderFromSun
+    };
+
+    await coll.insertOne(planetData);
+
+    // Vernieuw de lokale array met de nieuwste gegevens uit de database
+    const cursor = coll.find();
+    planetsArray = await cursor.toArray();
+
+    res.redirect('/planets');
+  } catch (error) {
+    console.error('Fout bij het toevoegen van de planeet:', error);
+    res.status(500).send('Interne serverfout');
+  } finally {
+    await client.close();
+  }
+});
+```
+
 ### Verbetering 
-Nadat het 'lezen' en 'creëren' was gelukt kwam ik door de voorbeelden dat ik het op een onhandige manier had gemaakt en het niet logisch is voor mezelf en andere. Dus ik heb gekeken naar dingen die beter konden, zoals: twee keer verbinding maken met de database, de finally en catch functie, de manier van data meegeven aan de ejs files. Op basis hiervan heb ik mijn code verbeterd waardoor het een stuk beter werkte en vooral duidelijke is wat er gebeurt. 
+Nadat het verbinden met de database en te posten naar de database was gelukt kwam ik door de voorbeelden dat ik het op een onhandige manier had gemaakt en het niet logisch is voor mezelf en andere. Dus ik heb gekeken naar dingen die beter konden, zoals: twee keer verbinding maken met de database, de finally en catch functie, de manier van data meegeven aan de ejs files. Op basis hiervan heb ik mijn code verbeterd waardoor het een stuk beter werkte en vooral duidelijke is wat er gebeurt. 
+
+```
+/* DB */
+const { MongoClient, ServerApiVersion, ObjectId, CommandStartedEvent } = require('mongodb')
+const uri = `mongodb+srv://${process.env.DB_NAME}:${process.env.DB_PASSWORD}@project-tech.aryifkw.mongodb.net/?retryWrites=true&w=majority&appName=project-tech`
+
+// Create a MongoClient with a MongoClientOptions object to set the Stable API version
+const client = new MongoClient(uri, {
+  serverApi: {
+    version: ServerApiVersion.v1,
+    strict: true,
+    deprecationErrors: true,
+  }
+});
+
+client.connect();
+const db = client.db("sample_guides");
+
+/* Find */
+app.get('/', async (req, res) => {
+  let query = {}
+  let options = { 
+    sort: { orderFromSun: 1 },
+    collation: { locale: 'en', caseLevel: false }
+  };
+
+  const planets = await db.collection('planets').find(query, options).toArray();
+  res.render('index', { planets });
+})
+
+/* Post */
+app.post('/', async (req, res) => {
+  let planetsData = {
+    name: req.body.name,
+    orderFromSun: parseInt(req.body.orderFromSun)
+  }
+
+  db.collection('planets').insertOne(planetsData)
+  res.redirect('/')
+})
+```
 
 ### Toepassing 
 Nadat mijn code werkte via het voorbeeld heb ik gekeken hoe ik dit toe kan passen op het inlog gedeelte van de app. Hiervoor heb ik eerst gekeken bij wat er allemaal van toepassing komt bij inlog en registratie formulieren, daarbij ben ik tot de volgende functie uitgekomen: 
