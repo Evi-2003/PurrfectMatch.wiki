@@ -1,4 +1,4 @@
-### Week 4
+# Week 4
 Deze week was ik begonnen met het verder maken van het registreren en van gegevens, en deze kunnen inzien op een andere pagina. 
 Nadat ik dit werkend had gemaakt, ging ik over in het veranderen naar een login scherm hiervan maken, waarbij je nadat je was ingelogd bij de inzendingen/gebruikers pagina terecht kon.
 
@@ -10,14 +10,14 @@ Dit wil ik meenemen naar volgende week, waarbij we de login gaan gebruiken voor 
 
 Ik heb momenteel niet echt vragen voor de andere. Ook omdat we wel goed met elkaar communiceren. 
 
-### Week 5
+# Week 5
 Deze week lag de focus om de statische pagina's om te zetten naar ejs. Nu de pagina's omgezet zijn kunnen we de dynamische gegevens inladen.
 Ook hebben we nu een concrete to-do list gemaakt. De database is deze week ook aangemaakt.
 We hebben goed contact gehouden via Whatsapp en houden elkaar op de hoogte van der veranderingen.
 
 We hebben niet echt nieuwe pakketten gebruikt, maar hebben wel een stuk meer gebruik gemaakt van Git wat weer leerzaam was. 
 
-### Week 6
+# Week 6
 ## **A. Oriënteren en begrijpen**
 Deze week heb ik vooral de focus gelegd op de dynamische paden, bijvoorbeeld, naar de pagina van het dier dat geadopteerd kan worden. 
 Hierin probeerde ik het dier, via de url, terug te krijgen op de pagina. Maar ik moest er wel voor zorgen dat als er 2 dezelfde dieren zijn met bijvoorbeeld de naam dat het wel kan. In principe kon dit makkelijk opgelost worden door gebruik te maken van ID's. Maar ik was hier toch niet helemaal fan van, omdat het linkje er uit zou zien als '/adopteren/234tbvcde4t43' inplaats van de dier van de naam. Dit kon ook worden opgelost door bijvoorbeeld een gebruikersnaam te koppelen aan de dieren, maar dat zou ook niet optimaal gaan, want de dieren maken niet zelf een account/username maar het baasje voor de dieren. 
