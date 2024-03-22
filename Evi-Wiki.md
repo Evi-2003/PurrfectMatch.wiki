@@ -82,5 +82,6 @@ app.post("/like", async (req, res) => {
 ## **D. Evalueren**
 Ik probeer zelf mijn code goed na te lezen of het begrijpbaar is met de comments. Ook probeer ik gekregen feedback zoveel mogelijk mee te nemen naar de code toe en probeer ook andere tips te geven. 
 
-## **E. Samen ontwerpen **
+
+## **E. Samen Ontwerpen**
 We proberen elkaar zoveel mogelijk feedback te geven tijdens het programmeren en het ontwerp zelf. Ik had als tip meegegeven aan de front-enders om te letten op de aria-labels, meta titles, en de toegankelijkheid in het algemeen. Ik probeer ook zoveel mogelijk open te staan voor feedback van de anderen. 
