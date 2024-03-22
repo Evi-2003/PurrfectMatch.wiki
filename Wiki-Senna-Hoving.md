@@ -144,5 +144,5 @@ app.post("/inloggen", async (req, res) => {
 ```
 
 ### Vragen
-Heb ik de sessions nu helemaal goed geimplementeerd, of mis ik nog een belangrijk onderdeel? 
-Moet ik nog meer waardes meegeven aan session? 
+- Heb ik de sessions nu helemaal goed geimplementeerd, of mis ik nog een belangrijk onderdeel? 
+- Moet ik nog meer waardes meegeven aan session? 
