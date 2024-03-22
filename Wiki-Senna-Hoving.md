@@ -1,7 +1,7 @@
 # Wiki Senna Hoving
 
 ## Week 4 (04/03 - 10/03)
-Deze week ben ik begonnen met het aan maken van een database op mongoDB, daar heb ik vervolgens objecten uit proberen te 'lezen' en 'creëren'. Dit heb ik als eerst gedaan aan de hand van de guide van mongoDB(https://www.mongodb.com/docs/guides/crud/read/). Hiermee heb ik dus de sample data over planeten uit mijn databse opgehaald en weergeven op een pagina. Ook heb een form hierbij toegevoegd waarmee je een objecten toe kan voegen aan de database met bijna dezelfde soort code als het ophalen. 
+Deze week ben ik begonnen met het aan maken van een database op mongoDB, daar heb ik vervolgens objecten uit proberen te verbinden met de database en te posten en get naar/van de database. Dit heb ik als eerst gedaan aan de hand van de guide van mongoDB(https://www.mongodb.com/docs/guides/crud/read/). Hiermee heb ik dus de sample data over planeten uit mijn databse opgehaald en weergeven op een pagina. Ook heb een form hierbij toegevoegd waarmee je een objecten toe kan voegen aan de database met bijna dezelfde soort code als het ophalen. 
 
 ```
 app.post('/', async (req, res) => {
@@ -32,7 +32,7 @@ app.post('/', async (req, res) => {
 ```
 
 ### Verbetering 
-Nadat het verbinden met de database en te posten naar de database was gelukt kwam ik door de voorbeelden dat ik het op een onhandige manier had gemaakt en het niet logisch is voor mezelf en andere. Dus ik heb gekeken naar dingen die beter konden, zoals: twee keer verbinding maken met de database, de finally en catch functie, de manier van data meegeven aan de ejs files. Op basis hiervan heb ik mijn code verbeterd waardoor het een stuk beter werkte en vooral duidelijke is wat er gebeurt. 
+Nadat het verbinden met de database en te posten en get naar/van de database was gelukt kwam ik door de voorbeelden dat ik het op een onhandige manier had gemaakt en het niet logisch is voor mezelf en andere. Dus ik heb gekeken naar dingen die beter konden, zoals: twee keer verbinding maken met de database, de finally en catch functie, de manier van data meegeven aan de ejs files. Op basis hiervan heb ik mijn code verbeterd waardoor het een stuk beter werkte en vooral duidelijke is wat er gebeurt. 
 
 ```
 app.post('/', async (req, res) => {
@@ -84,4 +84,65 @@ app.post("/inloggen", async (req, res) => {
 ```
 
 ## Week 6 (18/03 - 24/03)
-Deze week
+Afgelopen week heb de wacthwoorden van de gebruiker gehashed. Dit heb ik gedaan met behulp van bycrypt, bcrypt was op een makkelijke manier toe te voegen aan de huidige code en had ook een goede beschrijving op github. Dus als de gebruiker nu registreerd wordt het wachtwoord dat naar de database wordt gepost eerst gehashed, doormiddel van de volgende code `bcrypt.hash(req.body.repassword, 10, async (err, hashedWachtwoord)`. Het inloggen met de gahashde wacthwoorden was iets lastiger, eerst had ik het namelijk allemaal in één functie waardoor ik het zelf niet echt overzichtelijk meer vond. 
+```
+async function checkUser(email, wachtwoord) {
+  const user = await db.collection("users").findOne({ email: email });
+  if (user) {
+    let checkWachtwoord = req.body.wachtwoord === user.wachtwoord;
+    let checkWachtwoord = await bcrypt.compare(wachtwoord, user.wachtwoord);
+
+    if (checkWachtwoord) {
+      res.redirect("/profiel");
+      return true;
+    } else {
+      res.send("password not correct");
+      return false; 
+    }
+  } else {
+    res.redirect("/registreren");
+    return false;
+  }
+}
+```
+
+Dus vervolgens  heb ik het vegelijken van het ingevulde en gehashed/opgeslagen wachtwoord een apparte functie gemaakt die in de post functie wordt opgeroepen en wacht op een response (true/false).
+```
+async function checkUser(email, wachtwoord) {
+  const user = await db.collection("users").findOne({ email: email });
+  if (user) {
+    let checkWachtwoord = await bcrypt.compare(wachtwoord, user.wachtwoord);
+
+    if (checkWachtwoord) {
+      return true;
+    } else {
+      return false; 
+    }
+  } else {
+    return false;
+  }
+}
+```
+
+### Sessions
+Ook ben ik deze week nog bezig geweest met het toevoegen van sessions, waarbij ik express-sessions heb gebruikt. Hierbij heb ik eigenlijk heel simpel alleen de 'logginResultaat' samen met de user id meegegeven aan session, en vervolgens kijk ik bij de profile route of de session.user true of false is en op basis daarvan kan de gebruiker wel of niet naar de profile page. Wel heb ik het gevoel dat ik nog iets mis. 
+
+```
+app.post("/inloggen", async (req, res) => {
+  let email = req.body.email
+  let wachtwoord = req.body.wachtwoord
+
+  logginResultaat = await checkUser(email, wachtwoord);
+
+  if (logginResultaat) {
+    req.session.user = logginResultaat;
+    res.redirect("/profiel");
+  } else {
+    res.send('email of wachtwoord is onjuist');
+  }
+});
+```
+
+### Vragen
+Heb ik de sessions nu helemaal goed geimplementeerd, of mis ik nog een belangrijk onderdeel? 
+Moet ik nog meer waardes meegeven aan session? 
