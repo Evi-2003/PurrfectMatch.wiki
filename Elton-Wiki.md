@@ -13,6 +13,8 @@ Waar ga ik aan werken? - Nu met refresher op de html/css en een beetje meer kenn
 
 Waar loop ik tegen aan? - Voor nu loop ik nergens tegenaan voor vragen kan ik altijd wel terecht bij mijn teamgenoten die de oplossing weten.
 
+In de afgelopen week heb ik me gefocust op de design van de website. Ik heb onderzoek gedaan naar verschillende dierenasielen om vervolgens te kijken hoe de flow bij hun verliep. De flow heb ik dan toegepast op onze website en er aanpassingen aan gedaan. Ik heb ook gekeken naar de verschillende 
+
 # Week 6
 Mijn werk - In de afgelopen week heb ik mij gefocust op het maken van de volgende drie paginas: login, register en de vragenlijst.
 
