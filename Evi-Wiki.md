@@ -31,7 +31,7 @@ Zoals in A aangegeven heb ik geprobeerd rekening te houden met de eindgebruiker 
 
 Ook ben ik bezig geweest met het liken van een dier. Door het liken kan de gebruiker het dier snel terugvinden. Dit kan meteen op de assortiment pagina, en kan de gelikte dieren terug vinden op zijn account.
 
-## **C. Prototypen en uitwerken **
+## **C. Prototypen en uitwerken**
 Voor de eindgebruiker is het van belang dat punten als de URL en hoe je bijvoorbeeld een dier een like moet geven zo duidelijk mogelijk zijn. We hadden in het prototype in Figma al wel een goede opzet hiervoor. Maar deze week heb ik dus rekening geprobeerd te houden met het herkennen van de URL met gemak.
 
 Op deze manier wordt het linkje opgesteld:
