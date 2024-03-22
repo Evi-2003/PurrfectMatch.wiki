@@ -67,5 +67,21 @@ Deze week heb ik verder gewerkt aan de inlog en registratie feature in de app, i
 Daarna was het maken van de registratie pagina eigenlijk heel simpel, hiervoor kon ik namelijk grootendeels van mijn test post gebruiken, dus dat is samen met het aanpassen van de objecten goed gelukt. 
 Het inlog was echter wel nog een kleine uitdaging, in het begin wist ik namelijk niet zo goed hoe ik dit moest gaan maken. Maar uiteindelijk heb ik het op de volgende manier gedaan: ik haal het ingevulde email en wachtwoord op iit het form die stop ik in een const, vervolgens kijk ik of de email overheenkomt met een uit de database, als laatst vergelijk ik het ingevoerde wachtwoord met het wachtwoord van de opgehaalde email.
 
-### Verbeteren
-En het hashen en sessions toegevoegd.
+```
+app.post("/inloggen", async (req, res) => {
+  const user = await db.collection("users").findOne({ email: req.body.email });
+  if (user) {
+    let checkWachtwoord = req.body.wachtwoord === user.wachtwoord;
+    if (checkWachtwoord) {
+      res.redirect("/profiel");
+    } else {
+      res.send("password not correct");
+    }
+  } else {
+    res.redirect("/registreren");
+  }
+});
+```
+
+## Week 6 (18/03 - 24/03)
+Deze week
