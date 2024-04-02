@@ -1,14 +1,26 @@
-# Feedback week 3
+# Week 1 
+In week 1 hebben we een een refresh gekregen van javascript. Dit was voor mij nog best wel nodig omdat het voor mij meer dan een jaar geleden is dat ik iets van code heb geschreven. En ik heb javascript ook altijd best wel moeilijk gevonden ik begrijp de code vaak wel maar ik vindt het soms wel lastig om toe te passen.
+Daarnaast kregen we ook uitleg over het nieuwe soort javascript standaarden dus ES6. Een voorbeeld hiervan is bijvoorbeeld LET of CONST gebruiken als je variable wil maken in javascript.
 
-**Mijn werk**<br>
-Ik heb in de eerste week al wat gewerkt aan html, css en javascript.
+# Week 2 
+In het begin van week 2 kregen en de basics van backend dat voor iedereen handing maakt niet uit welk verdieping je binnen tech ging kiezen. Hiervoor moesten we verschillenden dingen downloaden en kregen we uitleg over de API en hoe je dat kunt toepassen.
+Ook kregen we verdieping in de keuze de ik gemaakt heb om front-end track te volgen. Hiervoor hebben we gebruik gemaakt van list.js.
+Aan het einde van de week werden de groepen gemaakt en zijn we begonnen met de eerste ideeën voor onze matching app. We kwamen samen met ideeën en kwamen uit met matching app met dieren.
 
-**Mijn taken komende week**<br>
-* Ik wil een bestand maken met alle dieren en de informatie daarover.
-* Ik wil wireframes maken om mij en mijn teamgenoten een idee te laten geven hoe het er ongeveer uit kan zien.
-* Een kleuren thema bedenken.
-* Een sitemap maken om te bedenken van de flow van de website.
-* De gemaakte flow uitwerken met html.
+# Vakantieweek
+In de voorjaarsvakantie ben ik bezig geweest met proberen of ik het zelf aan de praat zou krijgen om een te kunnen filteren en sorteren op een klein gemaakt website. Dit was wel volledig gemaakt met front-end, dus werd ik de dieren gewoon als een lijstje in de html. Maar hierdoor kon ik een beetje kijken hoe het werkt met de opdrachten die we van Sanne kregen. Deze opdrachten viond ik super handig omdat ik het heel handig vind om daar inspiratie uit te halen.
 
-**Mijn zwaktes**<br>
-* Ik heb een beetje moeite om te bedenken wat ik precies als frond-end specialisatie kan doen(heb het wel al met Berry besproken en heb wel al een beetje een idee).
+# Week 3
+flow van de website bedenken
+# Week 4
+flow uitwerken
+kleuren thema bedenken
+# Week 5
+Carousel
+# Week 6
+Index pagina
+# Week 7
+In de deze week ben ik bezig geweest met de detail pagina
+# Week 8
+# Week 9
+Maandag 8 april 09:00 deadline
