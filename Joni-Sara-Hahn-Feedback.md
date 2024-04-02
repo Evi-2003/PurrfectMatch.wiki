@@ -12,15 +12,19 @@ In de voorjaarsvakantie ben ik bezig geweest met proberen of ik het zelf aan de 
 
 # Week 3
 flow van de website bedenken
-# Week 4
-flow uitwerken
 kleuren thema bedenken
+# Week 4
+flow meer uitwerken na de feedback
+De flow uitwerken in een static map 
+Kleuren thema uitwerken.
 # Week 5
 Carousel
+werken voor de eerste keer met ejs
 # Week 6
 Index pagina
 # Week 7
-In de deze week ben ik bezig geweest met de detail pagina
+Detail pagina
 # Week 8
+laatste lootjes
 # Week 9
 Maandag 8 april 09:00 deadline
