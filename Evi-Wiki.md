@@ -11,11 +11,21 @@ Dit wil ik meenemen naar volgende week, waarbij we de login gaan gebruiken voor 
 Ik heb momenteel niet echt vragen voor de andere. Ook omdat we wel goed met elkaar communiceren. 
 
 # Week 5
-Deze week lag de focus om de statische pagina's om te zetten naar ejs. Nu de pagina's omgezet zijn kunnen we de dynamische gegevens inladen.
-Ook hebben we nu een concrete to-do list gemaakt. De database is deze week ook aangemaakt.
-We hebben goed contact gehouden via Whatsapp en houden elkaar op de hoogte van der veranderingen.
 
-We hebben niet echt nieuwe pakketten gebruikt, maar hebben wel een stuk meer gebruik gemaakt van Git wat weer leerzaam was. 
+## **A. Oriënteren en begrijpen**
+Deze week was een combinatie van de techniek maar ook een stuk interactie. We hebben gefocust op Git maar ook Ejs. Ook hebben we de database ingericht. 
+
+## **B. Verbeelden en conceptualiseren**
+De belang van de gebruiker is om de nieuwste data te zien binnen de website. Ook verwacht dat de gebruiker dat de header en footer op de pagina's niet veranderen van styling. Omdat we deze hebben opgesplit in partials is dit makkelijker te beheren voor de ontwikkelaars, maar heeft het ook een voordeel voor de eindgebruiker. 
+
+## **C. Prototypen en uitwerken**
+We hebben de footer en header in verschillende partials opgesplit. 
+
+## **D. Evalueren**
+We hebben deze week de statische pagina's omgezet naar dynamische pagina's. Waarbij de nieuwe data meteen in de pagina's komen. Hier hebben we met elkaar aan gewerkt. 
+
+## **E. Samen Ontwerpen**
+Deze week liepen we tegen enkele problemen aan met Git. Het ging vooral om merge conflicten met de verschillende branches. Hier hebben we samen aan gewerkt. Tijdens de feedback sessie hebben we gewerkt de to-do's. 
 
 # Week 6
 ## **A. Oriënteren en begrijpen**
