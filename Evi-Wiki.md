@@ -1,3 +1,18 @@
+# Week 1 & 2
+De eerste 2 weken waren de introductie opdrachten voor de back-end met mongodb. Ook hebben we de richting gekozen, en zijn we ingedeeld in een groepje. We hebben elkaar dan ook een beetje leren kennen en een idee/concept bedacht. 
+
+# Week 3
+
+## **A. Oriënteren en begrijpen**
+
+## **B. Verbeelden en conceptualiseren**
+
+## **C. Prototypen en uitwerken**
+
+## **D. Evalueren**
+
+## **E. Samen Ontwerpen**
+
 # Week 4
 
 ## **A. Oriënteren en begrijpen**
