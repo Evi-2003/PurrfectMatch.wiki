@@ -4,14 +4,25 @@ De eerste 2 weken waren de introductie opdrachten voor de back-end met mongodb. 
 # Week 3
 
 ## **A. Oriënteren en begrijpen**
+We hebben gekozen voor extra functionaliteiten als het opslaan van dieren om de eindgebruikers ervaring te laten verbeteren door ze sneller hun favorieten dieren terug te laten vinden. We proberen ook de standaard verwachte functies van elk soort matching website terug te brengen in de website. 
 
 ## **B. Verbeelden en conceptualiseren**
+We hebben deze week vastgesteld wat er allemaal nodig is voor de applicatie, en wat de randvoorwaarde gaat zijn voor de komende weken.
+1. Katachtigen adopteren door een verzoek te sturen naar de eigenaar
+2: Afbeeldingen kunnen zien van het dier
+3: Kunnen filteren en sorteren op de dieren
+4: Kunnen inloggen en registreren
+5: Gegevens van het dier in kunnen zien
+6: Een dier kunnen liken, om op te slaan en later bij terug te komen.
 
 ## **C. Prototypen en uitwerken**
+Deze week hebben we het over forms gehad in de les, het posten hiervan, en de data verwerken aan de server kant. Ook hebben we een eigen database aangemaakt bij MongoDB, en hebben het weer gehad over de .env bestand met de geheime variabelen. 
 
 ## **D. Evalueren**
+Met de schermen die nu worden gevisualiseerd door de front-end'ers kunnen we makkelijker zien of we alles hebben of dat we nog aanvullende functies zullen toevoegen. 
 
 ## **E. Samen Ontwerpen**
+We hebben het met elkaar gehad over hoe de gebruikerservaring gaat zijn, hoe ze de applicatie doorlopen, en wat er allemaal nodig is. 
 
 # Week 4
 
