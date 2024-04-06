@@ -144,3 +144,126 @@ Ik probeer zelf mijn code goed na te lezen of het begrijpbaar is met de comments
 
 ## **E. Samen Ontwerpen**
 We proberen elkaar zoveel mogelijk feedback te geven tijdens het programmeren en het ontwerp zelf. Ik had als tip meegegeven aan de front-enders om te letten op de aria-labels, meta titles, en de toegankelijkheid in het algemeen. Ik probeer ook zoveel mogelijk open te staan voor feedback van de anderen. 
+
+# Week 7
+## **A. Oriënteren en begrijpen**
+Deze week hebben we het over de build tools gehad. We willen ook Minify gaan gebruiken voor de Javascript en de CSS te verkleinen. Ook verkleinen we de gebruikte afbeeldingen om de snelheid dat ze worden ingeladen te optimaliseren. 
+We hebben het pakket node-minify gevonden die het gemakkelijk maakt om met Node de code te verkleinen. Het vermindert ook de load op de server en aan de kant van de eindgebruiker. 
+
+## **B. Verbeelden en conceptualiseren**
+De gebruikersbehoefte hier is om een stabiele en snelle ervaring te hebben op de website. Bijvoorbeeld, met een sloom netwerk, op 3g, op een sloom apparaat, etc. Als de website traag laadt, dan klikken mensen snel weg uit frustratie. Als we het zo kunnen optimaliseren om dit te voorkomen zorgt dat voor een top-ervaring voor de eindgebruiker.
+
+## **C. Prototypen en uitwerken**
+We lazy loaden de afbeeldingen later op de pagina met het gebruik van het lazy loading attribuut:
+`<img loading="lazy" src="..." alt="..." />`
+We gebruiken Minify en Uglifyjs hier om de javascript te minifen:
+`minify({
+   compressor: uglifyES,
+   input: 'static/script/script.js',
+  output: 'static/script/output.min.js',
+ });`
+
+Hetzelfde doen we voor de CSS met het pakket Clean-css:
+`minify({
+  compressor: cleanCSS,
+  input: 'static/style.css',
+  output: 'static/converted-css.css',
+  callback: function (err, min) {}
+});`
+Ook hebben ik gewerkt het het fetchen van de data voor de adoptie pagina, met het sorteren en filteren. Dit doe ik aan de server kant, met sessies.
+`app.get("/adoptie", async (req, res) => {
+  let likedIds;
+  let dieren;
+  let userFromDb;
+  let selectedSortingMethod = "";
+  let selectedSpecies = [];
+  let selectedGenders = [];
+
+  // Check if there's a selected sorting method in session
+  if (req.session.selectedSortingMethod) {
+    selectedSortingMethod = req.session.selectedSortingMethod;
+  }
+
+  // Check if there are selected species and genders from previous filtering
+  if (req.session.selectedSpecies) {
+    selectedSpecies = req.session.selectedSpecies;
+  }
+  if (req.session.selectedGenders) {
+    selectedGenders = req.session.selectedGenders;
+  }
+
+  try {
+    // Getting the animals
+    dieren = await db.collection("dieren").find().toArray();
+
+    // Filtering based on selected species
+    if (selectedSpecies.length > 0) {
+      dieren = dieren.filter((dier) =>
+        selectedSpecies.includes(dier.soort.toLowerCase())
+      );
+    }
+
+    // Filtering based on selected genders
+    if (selectedGenders.length > 0) {
+      dieren = dieren.filter((dier) =>
+        selectedGenders.includes(dier.geslacht.toLowerCase())
+      );
+    }
+
+    // Sorting based on selected method
+    if (req.session.user) {
+      // Ophalen antwoorden matching voor soorteren
+      const userId = { _id: new ObjectId(req.session.user.id) };
+      userFromDb = await db.collection("users").findOne(userId);
+      // If the user, for whatever reaseon, does not have the answered question in it's profile, just load all the animals in default sorting
+      const doesAnswersExist = userFromDb?.antwoorden ? true : false;
+      if (doesAnswersExist) {
+        let matchedDier = await match(userFromDb.antwoorden);
+        dieren = matchedDier;
+      } else {
+        dieren = await db.collection("dieren").find().toArray();
+      }
+    } else if (selectedSortingMethod === "jongOud") {
+      dieren.sort((a, b) => a.leeftijd - b.leeftijd);
+    } else if (selectedSortingMethod === "oudJong") {
+      dieren.sort((a, b) => b.leeftijd - a.leeftijd);
+    } else if (selectedSortingMethod === "lichtZwaar") {
+      dieren.sort((a, b) => a.gewicht - b.gewicht);
+    } else if (selectedSortingMethod === "zwaarLicht") {
+      dieren.sort((a, b) => b.gewicht - a.gewicht);
+    }
+
+    // Getting the user, for the liked animals
+    if (req.session.user) {
+      const userId = { _id: new ObjectId(req.session.user.id) };
+      userFromDb = await db.collection("users").findOne(userId);
+      likedIds = userFromDb?.liked?.map((item) => item.id._id.toString()) || [];
+    }
+
+    res.render("pages/adoptie", {
+      dieren: dieren,
+      user: req.session.user,
+      likedIds: likedIds,
+      account: req?.session?.user,
+      selectedSortingMethod: selectedSortingMethod,
+      selectedSpecies: selectedSpecies,
+      selectedGenders: selectedGenders,
+    });
+  } catch (error) {
+    console.error("Error fetching, sorting, and filtering animals:", error);
+    res.render("pages/adoptie", {
+      dieren: [],
+      user: null,
+      likedIds: null,
+      account: req?.session?.user,
+      selectedSortingMethod: selectedSortingMethod,
+      selectedSpecies: selectedSpecies,
+      selectedGenders: selectedGenders,
+    });
+  }
+});` 
+## **D. Evalueren**
+Ik wil kijken of ik nog de tijd ga hebben om misschien ook de meerdere foto's van het dier te verwerken op de adoptie pagina inplaats van alleen de eerste afbeelding. Maar dit zal in combinatie samen gaan met de front-end(ers). 
+
+## **E. Samen Ontwerpen**
+We hebben deze week het vooral gehad over de toegankelijkheid van de code. Ook hebben we gekeken naar elkaar code en het proberen netter te maken door functies te combineren en op te schonen. 
