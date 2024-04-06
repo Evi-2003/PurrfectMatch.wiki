@@ -350,32 +350,32 @@ Nu kan ik controleren of het verzoek al is gestuurd en kan ik de knop omzetten i
 Om de e-mail werkend te maken heb ik gebruik gemaakt van node-mailer.
 `const nodemailer = require("nodemailer");`
 Deze moet je instellen met de SMTP-instellingen. Het wachtwoord van het SMTP-account hebben we in onze .env gezet.
-`const smtpServer = nodemailer.createTransport({
-  host: "smtp.mailersend.net",
-  port: 587,
-  secure: false,
-  auth: {
-    user: "MS_dbCI4o@trial-ynrw7gyqe2k42k8e.mlsender.net",
-    pass: process.env.SMTP_PASSWORD,
-  },
-});`
-Ik heb een aparte functie gemaakt om de e-mail gemakkelijk te kunnen versturen vanaf verschillende plekken in de server.js
-`function sendEmail({ toEmail, content, subject }) {
-  const mailOptions = {
-    from: "PurrfectMatch <purrfect@trial-ynrw7gyqe2k42k8e.mlsender.net>",
-    to: toEmail, // Geadresseerde e-mailadres
-    subject: subject, // Onderwerp van het e-mailbericht
-    text: content, // Tekst van het e-mailbericht
-  };
-  smtpServer.sendMail(mailOptions, (error, info) => {
-    if (error) {
-      console.log("Fout bij het versturen van het e-mailbericht:", error);
-    } else {
-      console.log("E-mailbericht succesvol verstuurd:", info.response);
-    }
-  });
-}
-`
+``const smtpServer = nodemailer.createTransport({`
+  `host: "smtp.mailersend.net",`
+  `port: 587,`
+  `secure: false,`
+  `auth: {`
+    `user: "MS_dbCI4o@trial-ynrw7gyqe2k42k8e.mlsender.net",`
+    `pass: process.env.SMTP_PASSWORD,`
+  `},`
+`});``
+`Ik heb een aparte functie gemaakt om de e-mail gemakkelijk te kunnen versturen vanaf verschillende plekken in de server.js`
+``function sendEmail({ toEmail, content, subject }) {`
+  `const mailOptions = {`
+    `from: "PurrfectMatch <purrfect@trial-ynrw7gyqe2k42k8e.mlsender.net>",`
+    `to: toEmail, // Geadresseerde e-mailadres`
+    `subject: subject, // Onderwerp van het e-mailbericht`
+    `text: content, // Tekst van het e-mailbericht`
+  `};`
+  `smtpServer.sendMail(mailOptions, (error, info) => {`
+    `if (error) {`
+      `console.log("Fout bij het versturen van het e-mailbericht:", error);`
+    `} else {`
+      `console.log("E-mailbericht succesvol verstuurd:", info.response);`
+    `}`
+  `});`
+`}`
+
 Deze kan worden gebruikt met een simpele regel code:
 `sendEmail({ toEmail: "mail@eviwammes.nl", subject: "test", content: "This is a test!" });`
 
