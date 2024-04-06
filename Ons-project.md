@@ -39,7 +39,9 @@ Versie 1<br>
 Versie 2<br>
 <img width="492" alt="Schermafbeelding 2024-04-06 om 9 45 40 AM" src="https://github.com/Evi-2003/PurrfectMatch/assets/81301092/561542d3-5ecc-467a-84b4-4bd62f82d857"><br>
 versie 3<br>
-<img width="403" alt="Schermafbeelding 2024-04-06 om 9 44 30 AM" src="https://github.com/Evi-2003/PurrfectMatch/assets/81301092/4f9e21e6-26a3-4359-87e3-d2130b91bc84">
+<img width="403" alt="Schermafbeelding 2024-04-06 om 9 44 30 AM" src="https://github.com/Evi-2003/PurrfectMatch/assets/81301092/4f9e21e6-26a3-4359-87e3-d2130b91bc84"><br>
+Hier is ook een link naar het figma bord.
+https://www.figma.com/file/8uMurnM22enXQ2Lkhs4Xm7/Purrfect-team-4-Tech?type=design&node-id=0%3A1&mode=design&t=rldO8taeHgQuo1Y4-1
 
 # Kleuren thema
 Versie 1<br>
@@ -50,7 +52,7 @@ Uiteindelijke versie<br>
 
 ## Features 
 Alle features die in het huidige ontwerp van de app zitten / gemaakt moeten worden: 
-- Inloggen op een bestaand account
+- Inloggen op een bestaand account 
 - Registreren / Aanmaken van een account
 - Aanbieden van een dier
 - Filteren op dieren 
@@ -136,7 +138,7 @@ De gegevens die wij nodig hebben van de gebruikers (aanbieders en zoekers) en de
 
 
 
- <---------- begin formulier voor het afstand doen van een dier --------->
+ <---------- begin formulier voor het afstand doen van een dier v1 --------->
 
 Persoonlijke Informatie:
 
@@ -168,3 +170,13 @@ Opmerkingen / Extra Informatie:
 Gebruik dit gedeelte om eventuele extra informatie toe te voegen die u relevant acht:
 
  <---------- Einde formulier voor het afstand doen van een dier --------->
+
+De formuliertjes zijn wel iets anders geworden we willen nu van het dier weten.
+1. Een foto kan ook meerdere zijn
+2. De naam
+3. Soort
+4. leeftijd
+5. Gewicht
+6. Geslacht
+7. Ja/ nee vragen over het dier die samenhangen met de vragenlijst voor de gebruiker voor het matchen.
+8. Als laatst een omschrijving van het dier zelf.
