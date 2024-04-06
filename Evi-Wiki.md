@@ -1,14 +1,37 @@
 # Week 4
-Deze week was ik begonnen met het verder maken van het registreren en van gegevens, en deze kunnen inzien op een andere pagina. 
-Nadat ik dit werkend had gemaakt, ging ik over in het veranderen naar een login scherm hiervan maken, waarbij je nadat je was ingelogd bij de inzendingen/gebruikers pagina terecht kon.
 
-Ook heb ik meteen even gekeken naar het encryptie gedeelte van het wachtwoord, dit heb ik gedaan met het pakket bcrypt die ChatGPT heeft aangeraden. Zo kon ik na registratie en bij het inloggen het wachtwoord encrypted opslaan in de database. 
+## **A. Oriënteren en begrijpen**
+Ik heb gewerkt aan de producteisen waarbij de eindgebruiker gebruik maakt van sessies met Express Sessions. Zodat ze ingelogd blijven. Ook heb ik gewerkt aan aan de veiligheid van de applicatie waarbij er encryptie wordt gebruikt voor de wachtwoorden met Bcrypt, dit is samen gedaan met Senna. We hebben gekozen voor Express Sessions omdat dit een fijne integratie heeft met Express. Express Session heeft veel functies ingebouwd, ook heeft het verschillende opties voor opslag opties. Dit kan ook fijn zijn om ooit te gaan schalen. Bcrpt is van zichzelf erg veilig, door het gebruik van een sterkte hashing methode, ook is het meer bestendig tegen brute-force methodes. Hoewel het niet 100% bestendig is tegen zulke soort aanvallen. 
 
-Ook heb ik het pakket "express-session" gebruikt om de sessie bij de te houden aan de serverkant van de applicatie. Ook kunnen gebruikers uitloggen, hier 'detroy' ik de sessie waardoor de gebruiker is uitgelogd. Dan kan de gebruiker vervolgens ook niet meer bij de inzendingen/gebruikers pagina.
+## **B. Verbeelden en conceptualiseren**
+Het is een groot belang voor de eindgebruiker dat hun gegevens veilig worden opgeslagen, en zo ook dat ze ingelogd blijven in de sessie. Van daar dat we ook hebben gekozen voor het gebruik van sessies. We gebruiken sessies boven localstorage, dit voorkomt gevaren als XSS-attacks/CSRF-attacks, ingelogd blijven op openbare computers.
 
-Dit wil ik meenemen naar volgende week, waarbij we de login gaan gebruiken voor het project. 
+## **C. Prototypen en uitwerken**
+We gebruiken het volgende stuk code. Dit is een deel code gecombineerd van Senna en ik. Het gaat hier om het registreren van de gebruiker met het wachtwoord ge-enrypt.
+`  bcrypt.hash(req.body.repassword, 10, async (err, hashedWachtwoord) => {
+    let userData = {
+      profielfoto: filename,
+      voornaam: req.body.voornaam,
+      tussenvoegsel: req.body.tussenvoegsel,
+      achternaam: req.body.achternaam,
+      geslacht: req.body.geslacht,
+      postcode: req.body.postcode,
+      straatnaam: req.body.straatnaam,
+      huisnummer: parseInt(req.body.huisnummer),
+      toevoeging: req.body.toevoeging,
+      woonplaats: req.body.woonplaats,
+      geboortedatum: req.body.geboortedatum,
+      telefoonnummer: req.body.telefoonnummer,
+      email: req.body.email,
+      wachtwoord: hashedWachtwoord,
+      liked: [],
+    };`
+## **D. Evalueren**
+In de huidige versie laten we niet op een mooie manier zien of het wachtwoord verkeerd is ingevuld. Dit gaat dan ook op de to-do list om de gebruikerservaring te verbeteren. 
 
-Ik heb momenteel niet echt vragen voor de andere. Ook omdat we wel goed met elkaar communiceren. 
+## **E. Samen Ontwerpen**
+We hebben code gecombineerd van Senna en mij. Deze hebben we samen gevoegd met de code van de front-enders. 
+Ook hebben we na de feedback-sessie gewerkt om GitHub bij te werken met de wiki. 
 
 # Week 5
 
