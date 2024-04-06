@@ -388,6 +388,7 @@ De mail functie zou fijn zijn als we het met SSL kunnen versturen. Hiervoor hebb
 ## **E. Samen Ontwerpen**
 Senna en ik hebben elkaars code nog eens goed doorgenomen en vragen aan elkaar gesteld erover. Ook hebben we elkaar tips te geven om de code te verbeteren. 
 Dit is de feedback die ik van Senna heb gekregen:
-`1: Overweeg om een aparte functie te maken voor het renderen van de pagina 'adoptie'. Momenteel wordt dezelfde code herhaald voor zowel 'adoptie' (regel 412) als 'like' (regel 621). Door een aparte functie te maken, verbeter je de herbruikbaarheid en onderhoudsvriendelijkheid van je code. 2: Sommige stukjes van jouw code staan momenteel tussen de routes. Het zou beter zijn om deze stukjes erboven te plaatsen voor een betere structuur en leesbaarheid.` Deze verbeteringen heb ik ook doorgevoerd in de code. 
+1. Overweeg om een aparte functie te maken voor het renderen van de pagina 'adoptie'. Momenteel wordt dezelfde code herhaald voor zowel 'adoptie' (regel 412) als 'like' (regel 621). Door een aparte functie te maken, verbeter je de herbruikbaarheid en onderhoudsvriendelijkheid van je code. 
+2. Sommige stukjes van jouw code staan momenteel tussen de routes. Het zou beter zijn om deze stukjes erboven te plaatsen voor een betere structuur en leesbaarheid. Deze verbeteringen heb ik ook doorgevoerd in de code. 
 
 # Week 9 (/10) Beoordeling
