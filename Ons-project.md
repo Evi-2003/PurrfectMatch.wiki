@@ -33,7 +33,7 @@ Dierenliefhebbers die graag katachtigen dieren willen helpen ondersteunen. Voor 
 2. Inlog/Registreren, Naam | Achternaam | Leeftijd | wachtwoord |  email
 3. Vragenlijst om een dier te kunnen koppelen
 
-# Flow
+**Flow**<br>
 Versie 1<br>
 <img width="492" alt="Schermafbeelding 2024-03-07 om 10 10 12 AM" src="https://github.com/Evi-2003/PurrfectMatch/assets/81301092/b0d5c437-b407-47c0-91d8-887cebc81cf0"><br>
 Versie 2<br>
@@ -43,14 +43,14 @@ versie 3<br>
 Hier is ook een link naar het figma bord.
 https://www.figma.com/file/8uMurnM22enXQ2Lkhs4Xm7/Purrfect-team-4-Tech?type=design&node-id=0%3A1&mode=design&t=rldO8taeHgQuo1Y4-1
 
-# Kleuren thema
+**Kleuren Thema**<br>
 Versie 1<br>
 <img width="620" alt="Schermafbeelding 2024-03-07 om 10 11 02 AM" src="https://github.com/Evi-2003/PurrfectMatch/assets/81301092/c1e0b21b-b54f-4da5-a249-57a1adf9e345"><br>
 Uiteindelijke versie<br>
 <img width="340" alt="Schermafbeelding 2024-04-06 om 10 15 17 AM" src="https://github.com/Evi-2003/PurrfectMatch/assets/81301092/df85f9fb-831c-4263-a686-d64531aef6be">
 
 
-## Features 
+**Features**<br> 
 Alle features die in het huidige ontwerp van de app zitten / gemaakt moeten worden: 
 - Inloggen op een bestaand account 
 - Registreren / Aanmaken van een account
@@ -66,10 +66,10 @@ Alle features die in het huidige ontwerp van de app zitten / gemaakt moeten word
 - Contact??
 - Pop-up dat het aanbieden of adopteren goed is gegaan (op volgende scherm)??
 
-## Gegevens 
+**Gegevens**<br> 
 De gegevens die wij nodig hebben van de gebruikers (aanbieders en zoekers) en de dieren die worden aangeboden. 
 
-### Gebruiker:
+# Gebruiker:
 - Voornaam
 - Tussenvoegsel
 - Achternaam
@@ -83,7 +83,7 @@ De gegevens die wij nodig hebben van de gebruikers (aanbieders en zoekers) en de
 - Wachtwoord
 
 
-### Dieren:
+# Dieren:
 <-------------- begin Voor normale huiskatten -------------->
 
     Algemene informatie:
