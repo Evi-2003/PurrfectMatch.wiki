@@ -279,7 +279,7 @@ Ik heb ook nog een extra functie ingebracht waardoor we kunnen mailen vanaf de w
 ## **B. Verbeelden en conceptualiseren**
 Ik heb gewerkt aan het duidelijk weergeven wanneer je al een adoptie-verzoek hebt gestuurt naar de desbetreffende gebruiker. 
 In de bezoeker sla ik op welke verzoeken zijn gestuurd, met het verzoek-id, en de id van het desbetreffende dier. 
-```
+
 app.post("/verzoek", checkSession, async (req, res) => {
   //Ophalen aanbiederId via de dierId
   const dierId = { _id: new ObjectId(req.body.dierId) };
@@ -327,7 +327,7 @@ app.post("/verzoek", checkSession, async (req, res) => {
       res.redirect("/adoptie");
     }
   }
-});```
+});
 
 Vervolgens sla ik dit op in de sessie, dit voorkomt extra verzoeken naar de database. 
 Nu kan ik controleren of het verzoek al is gestuurd en kan ik de knop omzetten in 'Verzoek al gestuurd'.
@@ -337,7 +337,7 @@ Nu kan ik controleren of het verzoek al is gestuurd en kan ik de knop omzetten i
                           Adopteren
                           <% } %>
                         </button>`
-`      if (req.session.user.verstuurdeVerzoeken) {
+      if (req.session.user.verstuurdeVerzoeken) {
         req.session.user.verstuurdeVerzoeken.forEach((element) => {
           Object.keys(element).forEach(function (key) {
             if (element[key] == dierId) {
@@ -351,31 +351,31 @@ Nu kan ik controleren of het verzoek al is gestuurd en kan ik de knop omzetten i
 Om de e-mail werkend te maken heb ik gebruik gemaakt van node-mailer.
 `const nodemailer = require("nodemailer");`
 Deze moet je instellen met de SMTP-instellingen. Het wachtwoord van het SMTP-account hebben we in onze .env gezet.
-``const smtpServer = nodemailer.createTransport({`
-  `host: "smtp.mailersend.net",`
-  `port: 587,`
-  `secure: false,`
-  `auth: {`
-    `user: "MS_dbCI4o@trial-ynrw7gyqe2k42k8e.mlsender.net",`
-    `pass: process.env.SMTP_PASSWORD,`
-  `},`
-`});``
-`Ik heb een aparte functie gemaakt om de e-mail gemakkelijk te kunnen versturen vanaf verschillende plekken in de server.js`
-``function sendEmail({ toEmail, content, subject }) {`
-  `const mailOptions = {`
-    `from: "PurrfectMatch <purrfect@trial-ynrw7gyqe2k42k8e.mlsender.net>",`
-    `to: toEmail, // Geadresseerde e-mailadres`
-    `subject: subject, // Onderwerp van het e-mailbericht`
-    `text: content, // Tekst van het e-mailbericht`
-  `};`
-  `smtpServer.sendMail(mailOptions, (error, info) => {`
-    `if (error) {`
-      `console.log("Fout bij het versturen van het e-mailbericht:", error);`
-    `} else {`
-      `console.log("E-mailbericht succesvol verstuurd:", info.response);`
-    `}`
-  `});`
-`}`
+`const smtpServer = nodemailer.createTransport({
+  host: "smtp.mailersend.net",
+  port: 587,
+  secure: false,
+  auth: {
+    user: "MS_dbCI4o@trial-ynrw7gyqe2k42k8e.mlsender.net",
+    pass: process.env.SMTP_PASSWORD,
+  },
+});`
+Ik heb een aparte functie gemaakt om de e-mail gemakkelijk te kunnen versturen vanaf verschillende plekken in de server.js
+`function sendEmail({ toEmail, content, subject }) {
+  const mailOptions = {
+    from: "PurrfectMatch <purrfect@trial-ynrw7gyqe2k42k8e.mlsender.net>",
+    to: toEmail, // Geadresseerde e-mailadres
+    subject: subject, // Onderwerp van het e-mailbericht
+    text: content, // Tekst van het e-mailbericht
+  };
+  smtpServer.sendMail(mailOptions, (error, info) => {
+    if (error) {
+      console.log("Fout bij het versturen van het e-mailbericht:", error);
+    } else {
+      console.log("E-mailbericht succesvol verstuurd:", info.response);
+    }
+  });
+}`
 
 Deze kan worden gebruikt met een simpele regel code:
 `sendEmail({ toEmail: "mail@eviwammes.nl", subject: "test", content: "This is a test!" });`
