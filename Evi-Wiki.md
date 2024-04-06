@@ -1,6 +1,8 @@
 # Week 1 & 2
 De eerste 2 weken waren de introductie opdrachten voor de back-end met mongodb. Ook hebben we de richting gekozen, en zijn we ingedeeld in een groepje. We hebben elkaar dan ook een beetje leren kennen en een idee/concept bedacht. 
 
+# Vakantie
+
 # Week 3
 
 ## **A. Oriënteren en begrijpen**
@@ -267,3 +269,122 @@ Ik wil kijken of ik nog de tijd ga hebben om misschien ook de meerdere foto's va
 
 ## **E. Samen Ontwerpen**
 We hebben deze week het vooral gehad over de toegankelijkheid van de code. Ook hebben we gekeken naar elkaar code en het proberen netter te maken door functies te combineren en op te schonen. 
+
+# Week 8
+
+## **A. Oriënteren en begrijpen**
+Deze week lag de focus op de laatste puntjes op de i zetten, fouten oplossen, bugs oplossen, en de laatste functies maken. 
+Ik heb ook nog een extra functie ingebracht waardoor we kunnen mailen vanaf de website. Bij het aanmaken van een account, adoptie verzoek sturen, contactformulier werkend maken. Ik heb hiervoor gebruik gemaakt van het pakket node-mailer (https://www.nodemailer.com/) en de smtp-service MailSend (https://www.mailersend.com) door hun gratis SMTP dienst, met hun eigen domein. NodeMailer is erg simpel om op te zetten, en neemt veel werk van je af om de mail te versturen. 
+
+## **B. Verbeelden en conceptualiseren**
+Ik heb gewerkt aan het duidelijk weergeven wanneer je al een adoptie-verzoek hebt gestuurt naar de desbetreffende gebruiker. 
+In de bezoeker sla ik op welke verzoeken zijn gestuurd, met het verzoek-id, en de id van het desbetreffende dier. 
+`app.post("/verzoek", checkSession, async (req, res) => {
+  //Ophalen aanbiederId via de dierId
+  const dierId = { _id: new ObjectId(req.body.dierId) };
+  const dierCollection = await db.collection("dieren").findOne(dierId);
+  const verzoekData = {
+    zoekerId: req.session.user.id,
+    dierId: req.body.dierId,
+    aanbiederId: dierCollection.aanbieder,
+    status: "Nog niet beoordeeld",
+  };
+
+  const data = await db.collection("verzoeken").insertOne(verzoekData);
+
+  // Koppel het verzoek dat je stuurt aan de gebruiker die het stuurt
+  const idNieuwVerzoek = data.insertedId;
+  const profielId = { _id: new ObjectId(req.session.user.id) };
+
+  try {
+    await db.collection("users").updateOne(profielId, {
+      $push: {
+        verstuurdeVerzoeken: {
+          verzoekId: idNieuwVerzoek,
+          animalId: req.body.dierId,
+        },
+      },
+    });
+    sendEmail({
+      toEmail: req.session.user.email,
+      subject: "Je adoptie verzoek is verstuurd!",
+      content:
+        "Je adoptie verzoek is verstuurd naar het baasje van " +
+        dierCollection.naam,
+    });
+  } catch (error) {
+    console.log(error);
+  } finally {
+    // Fetch the user again after modifying it. So the session doesnt have old data of the user
+    let userRefetched;
+    try {
+      userRefetched = await db.collection("users").findOne(profielId);
+    } catch (error) {
+      console.log(error);
+    } finally {
+      req.session.user = userRefetched;
+      res.redirect("/adoptie");
+    }
+  }
+});`
+
+Vervolgens sla ik dit op in de sessie, dit voorkomt extra verzoeken naar de database. 
+Nu kan ik controleren of het verzoek al is gestuurd en kan ik de knop omzetten in 'Verzoek al gestuurd'.
+`                        <button type="submit" name="dierId" aria-label="Adopteren" value="<%= dier._id %>" <% if(adoptionRequestAlreadySent) { %> disabled="true" <% } %>><% if(adoptionRequestAlreadySent) { %>
+                          Verzoek gestuurd
+                          <% } else { %>
+                          Adopteren
+                          <% } %>
+                        </button>`
+`      if (req.session.user.verstuurdeVerzoeken) {
+        req.session.user.verstuurdeVerzoeken.forEach((element) => {
+          Object.keys(element).forEach(function (key) {
+            if (element[key] == dierId) {
+              adoptionRequestAlreadySent = true;
+            }
+          });
+        });
+      }`
+
+## **C. Prototypen en uitwerken**
+Om de e-mail werkend te maken heb ik gebruik gemaakt van node-mailer.
+`const nodemailer = require("nodemailer");`
+Deze moet je instellen met de SMTP-instellingen. Het wachtwoord van het SMTP-account hebben we in onze .env gezet.
+`const smtpServer = nodemailer.createTransport({
+  host: "smtp.mailersend.net",
+  port: 587,
+  secure: false,
+  auth: {
+    user: "MS_dbCI4o@trial-ynrw7gyqe2k42k8e.mlsender.net",
+    pass: process.env.SMTP_PASSWORD,
+  },
+});`
+Ik heb een aparte functie gemaakt om de e-mail gemakkelijk te kunnen versturen vanaf verschillende plekken in de server.js
+`function sendEmail({ toEmail, content, subject }) {
+  const mailOptions = {
+    from: "PurrfectMatch <purrfect@trial-ynrw7gyqe2k42k8e.mlsender.net>",
+    to: toEmail, // Geadresseerde e-mailadres
+    subject: subject, // Onderwerp van het e-mailbericht
+    text: content, // Tekst van het e-mailbericht
+  };
+  smtpServer.sendMail(mailOptions, (error, info) => {
+    if (error) {
+      console.log("Fout bij het versturen van het e-mailbericht:", error);
+    } else {
+      console.log("E-mailbericht succesvol verstuurd:", info.response);
+    }
+  });
+}
+`
+Deze kan worden gebruikt met een simpele regel code:
+`sendEmail({ toEmail: "mail@eviwammes.nl", subject: "test", content: "This is a test!" });`
+
+In de e-mail komt alsnog de naam PurrfectMatch te staan, door de naam die ik heb ingesteld bij de van-adres.
+
+## **D. Evalueren**
+De mail functie zou fijn zijn als we het met SSL kunnen versturen. Hiervoor hebben we SSL nodig. Dit zou in principe kunnen zodra de website live staat op een server met een certificaat. 
+
+## **E. Samen Ontwerpen**
+Senna en ik hebben elkaars code nog eens goed doorgenomen en vragen aan elkaar gesteld erover. Ook hebben we elkaar tips te geven om de code te verbeteren. 
+
+# Week 9 (/10) Beoordeling
