@@ -35,15 +35,15 @@ Dierenliefhebbers die graag katachtigen dieren willen helpen ondersteunen. Voor 
 
 # Flow
 Versie 1<br>
-<img width="492" alt="Schermafbeelding 2024-03-07 om 10 10 12 AM" src="https://github.com/Evi-2003/PurrfectMatch/assets/81301092/b0d5c437-b407-47c0-91d8-887cebc81cf0">
+<img width="492" alt="Schermafbeelding 2024-03-07 om 10 10 12 AM" src="https://github.com/Evi-2003/PurrfectMatch/assets/81301092/b0d5c437-b407-47c0-91d8-887cebc81cf0"><br>
 Versie 2<br>
-<img width="492" alt="Schermafbeelding 2024-04-06 om 9 45 40 AM" src="https://github.com/Evi-2003/PurrfectMatch/assets/81301092/561542d3-5ecc-467a-84b4-4bd62f82d857">
+<img width="492" alt="Schermafbeelding 2024-04-06 om 9 45 40 AM" src="https://github.com/Evi-2003/PurrfectMatch/assets/81301092/561542d3-5ecc-467a-84b4-4bd62f82d857"><br>
 versie 3<br>
 <img width="403" alt="Schermafbeelding 2024-04-06 om 9 44 30 AM" src="https://github.com/Evi-2003/PurrfectMatch/assets/81301092/4f9e21e6-26a3-4359-87e3-d2130b91bc84">
 
 # Kleuren thema
 Versie 1<br>
-<img width="620" alt="Schermafbeelding 2024-03-07 om 10 11 02 AM" src="https://github.com/Evi-2003/PurrfectMatch/assets/81301092/c1e0b21b-b54f-4da5-a249-57a1adf9e345">
+<img width="620" alt="Schermafbeelding 2024-03-07 om 10 11 02 AM" src="https://github.com/Evi-2003/PurrfectMatch/assets/81301092/c1e0b21b-b54f-4da5-a249-57a1adf9e345"><br>
 Uiteindelijke versie<br>
 <img width="340" alt="Schermafbeelding 2024-04-06 om 10 15 17 AM" src="https://github.com/Evi-2003/PurrfectMatch/assets/81301092/df85f9fb-831c-4263-a686-d64531aef6be">
 
