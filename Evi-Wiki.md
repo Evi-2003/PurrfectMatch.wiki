@@ -279,7 +279,7 @@ Ik heb ook nog een extra functie ingebracht waardoor we kunnen mailen vanaf de w
 ## **B. Verbeelden en conceptualiseren**
 Ik heb gewerkt aan het duidelijk weergeven wanneer je al een adoptie-verzoek hebt gestuurt naar de desbetreffende gebruiker. 
 In de bezoeker sla ik op welke verzoeken zijn gestuurd, met het verzoek-id, en de id van het desbetreffende dier. 
-`
+```
 app.post("/verzoek", checkSession, async (req, res) => {
   //Ophalen aanbiederId via de dierId
   const dierId = { _id: new ObjectId(req.body.dierId) };
@@ -327,8 +327,7 @@ app.post("/verzoek", checkSession, async (req, res) => {
       res.redirect("/adoptie");
     }
   }
-});
-`
+});```
 
 Vervolgens sla ik dit op in de sessie, dit voorkomt extra verzoeken naar de database. 
 Nu kan ik controleren of het verzoek al is gestuurd en kan ik de knop omzetten in 'Verzoek al gestuurd'.
