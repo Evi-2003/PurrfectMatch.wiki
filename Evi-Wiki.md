@@ -392,7 +392,7 @@ Dit is de feedback die ik van Senna heb gekregen:
 2. En als laaste zou je misschien nog een apparte functie kunnen maken van het renderen van de page adoptie, want je voert precies dezelfde code bij adoptie (regel 412) en like (regel 621) uit.
 
 Hierna heb ik mijn code aangepast en er een aparte functie voor gemaakt:
-`async function fetchingAnimals(
+```async function fetchingAnimals(
   user,
   selectedSortingMethod,
   selectedSpecies = [],
@@ -455,7 +455,7 @@ Hierna heb ik mijn code aangepast en er een aparte functie voor gemaakt:
     console.error("Error fetching, sorting, and filtering animals:", error);
     return { dieren: [], userFromDb: null, likedIds: [] };
   }
-}`
+}```
 
 
 # Week 9 (/10) Beoordeling
