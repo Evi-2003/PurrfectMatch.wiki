@@ -391,4 +391,71 @@ Dit is de feedback die ik van Senna heb gekregen:
 1. Soms staan sommige stukjes van jouw code tussen de routes, ik zou het erboven zetten.
 2. En als laaste zou je misschien nog een apparte functie kunnen maken van het renderen van de page adoptie, want je voert precies dezelfde code bij adoptie (regel 412) en like (regel 621) uit.
 
+Hierna heb ik mijn code aangepast en er een aparte functie voor gemaakt:
+`async function fetchingAnimals(
+  user,
+  selectedSortingMethod,
+  selectedSpecies = [],
+  selectedGenders = []
+) {
+  let likedIds = [];
+  let dieren = [];
+  let userFromDb;
+
+  try {
+    // Getting the animals
+    dieren = await db.collection("dieren").find().toArray();
+
+    // Getting the user, for the liked animals
+    if (user) {
+      const userId = { _id: new ObjectId(user.id) };
+      userFromDb = await db.collection("users").findOne(userId);
+      likedIds = userFromDb?.liked?.map((item) => item.id._id.toString()) || [];
+    }
+
+    // Filtering based on selected species
+    if (selectedSpecies.length > 0) {
+      dieren = dieren.filter((dier) =>
+        selectedSpecies.includes(dier.soort.toLowerCase())
+      );
+    }
+
+    // Filtering based on selected genders
+    if (selectedGenders.length > 0) {
+      dieren = dieren.filter((dier) =>
+        selectedGenders.includes(dier.geslacht.toLowerCase())
+      );
+    }
+
+    // Sorting based on selected method
+    if (user && selectedSortingMethod === "relevant") {
+      // Ophalen antwoorden matching voor soorteren
+      const userId = { _id: new ObjectId(user.id) };
+      userFromDb = await db.collection("users").findOne(userId);
+      // If the user, for whatever reaseon, does not have the answered question in its profile, just load all the animals in default sorting
+      const doesAnswersExist = !!userFromDb?.antwoorden;
+      if (doesAnswersExist) {
+        const matchedDier = await match(userFromDb.antwoorden);
+        dieren = matchedDier;
+      } else {
+        dieren = await db.collection("dieren").find().toArray();
+      }
+    } else if (selectedSortingMethod === "jongOud") {
+      dieren.sort((a, b) => a.leeftijd - b.leeftijd);
+    } else if (selectedSortingMethod === "oudJong") {
+      dieren.sort((a, b) => b.leeftijd - a.leeftijd);
+    } else if (selectedSortingMethod === "lichtZwaar") {
+      dieren.sort((a, b) => a.gewicht - b.gewicht);
+    } else if (selectedSortingMethod === "zwaarLicht") {
+      dieren.sort((a, b) => b.gewicht - a.gewicht);
+    }
+
+    return { dieren, userFromDb, likedIds };
+  } catch (error) {
+    console.error("Error fetching, sorting, and filtering animals:", error);
+    return { dieren: [], userFromDb: null, likedIds: [] };
+  }
+}`
+
+
 # Week 9 (/10) Beoordeling
