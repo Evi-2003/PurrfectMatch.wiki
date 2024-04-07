@@ -459,3 +459,8 @@ Hierna heb ik mijn code aangepast en er een aparte functie voor gemaakt:
 
 
 # Week 9 (/10) Beoordeling
+
+# Bronnen
+ChatGPT. (n.d.). https://chat.openai.com/ voor het filteren van de dieren, om hier hulp bij te krijgen
+MDN Web Docs. (n.d.). MDN Web Docs. https://developer.mozilla.org/en-US/
+EJS -- Embedded JavaScript templates. (n.d.). https://ejs.co/#docs
