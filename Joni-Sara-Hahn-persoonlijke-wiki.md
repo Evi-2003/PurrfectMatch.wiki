@@ -33,9 +33,7 @@ Voor het filteren heb ik een formulier gemaakt met verschillende opties, zoals v
 
 # Week 8
 In de laatste week ben ik tijdens de eerste les een beetje blijven hameren op wat er nog moest gebeuren, ook al stond het meeste al wel. Toch waren er nog een paar dingen waarvan ik dacht dat er nog naar gekeken moest worden, zoals het feit dat er niets gebeurde als je op "adopteren" klikte op de detailpagina van een dier. Tijdens dat gesprek realiseerden we ons ook dat we nog eens goed moesten kijken naar hoe de vragenlijst het beste kon worden geïntegreerd in de applicatie, evenals naar het toevoegen van dieren en welke informatie daarvoor nodig was voor het matchen. Dus hebben we als team enkele aanpassingen gemaakt aan het formulier voor het toevoegen van dieren, en ik heb ook gewerkt aan een kleine pop-up voor het adopteren, waarbij je nog wordt gevraagd of je het echt wilt doen of niet.<br>
-Verder hebben we allemaal gewerkt aan de laatste details en hebben we ons gericht op het afronden van onze eigen wiki en competentieverslag.<br>
-![image](https://github.com/Evi-2003/PurrfectMatch/assets/81301092/0bd1ea4a-5d13-4ae4-8dee-79b3f16d3ce1)
-
+Verder hebben we allemaal gewerkt aan de laatste details en hebben we ons gericht op het afronden van onze eigen wiki en competentieverslag.
 
 
 # Week 9
