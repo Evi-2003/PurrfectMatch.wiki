@@ -1,8 +1,6 @@
 # Wiki Senna Hoving
 
-## Week 3 (26/03 - 03/03)
-
-## Week 4 (04/03 - 10/03)
+## Week 4 & 3 (27/02 - 10/03)
 Deze week ben ik begonnen met het aan maken van een database op mongoDB, daar heb ik vervolgens objecten uit proberen te verbinden met de database en te posten en get naar/van de database. Dit heb ik als eerst gedaan aan de hand van de guide van mongoDB(https://www.mongodb.com/docs/guides/crud/read/). Hiermee heb ik dus de sample data over planeten uit mijn databse opgehaald en weergeven op een pagina. Ook heb een form hierbij toegevoegd waarmee je een objecten toe kan voegen aan de database met bijna dezelfde soort code als het ophalen. 
 
 ```
@@ -142,6 +140,7 @@ async function checkUser(email, wachtwoord) {
 }
 ```
 
+### checkUser
 Dus vervolgens  heb ik het vegelijken van het ingevulde en gehashed/opgeslagen wachtwoord een apparte functie gemaakt die in de post functie wordt opgeroepen en wacht op een response (true/false). Ik heb hier een apparte functie van gemaakt omdat ik deze meerdere keer gebruik, en we op deze manier deze functie kunnen aanroepen bij de routes voor de pagina's waar de gebruiker alleen op kan komen als die ingelogd is. 
 
 ```
@@ -295,6 +294,7 @@ app.post("/matchenVragenlijst", async (req, res) => {
 });
 ```  
 
+### Match
 Met de volgende code vergelijk ik de antwoorden op de zes vragen van de dieren en gebruiker, en als een van die vragen overheen komt dan gaat het 'matchedCount' omhoog. Dan doet die dat bij alle dieren, en zet die ze in een array. En vervolgend order ik die array dan op basis van die 'matchedCount' zodat de dieren die het meest overeen komen / beste match zijn, als eerst in de array komen te staan en dan afloopt naar minste 'matchedCount'. 
 
 ```
